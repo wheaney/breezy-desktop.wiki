@@ -50,6 +50,16 @@ makepkg -si
 # Continue with wheaney's setup instructions
 [Instructions](../#non-gnome-setup)
 
+# A note on wide-screen mode with Viture Pro glasses (and possibly others?)
+Sometimes the mouse is constrained to a 1920-pixel region in the middle of the screen. If this occurs, you can try the following steps:
+1. Quit Breezy,
+2. Put glasses into side-by-side mode -- a long press on the darkening button will do this on the Viture Pro,
+3. Launch Breezy with double-width,
+```
+MUTTER_DEBUG_DUMMY_MODE_SPECS='3840x1080@60' exec dbus-run-session -- gnome-shell --nested
+```
+4. Make sure you have "wide screen" checked in Breezy settings.
+
 # Thanks to TTachyon on Reddit for some very important info
 https://www.reddit.com/r/SteamDeck/comments/t92ozw/for_compiling_c_code
 
