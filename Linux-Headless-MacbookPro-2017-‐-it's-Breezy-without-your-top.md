@@ -40,7 +40,7 @@ I have been deving and coding for over 45 years now, many years of over 10 hours
 Turn it into a Cyberdeck
 
 ## How low can you go.. (Other devices, tried)
-Once I saw Breezy working so well I tried some of my other devices. I have a few, just to see if lower spec machines could cope.
+Once I saw Breezy working so well I tried some of my other devices, I have a few. Just to see if lower spec machines could cope.
 ### **Breezes it**
 Asus Zenbook Pro 14 Duo. As you would expect, this machine breezes it. This device although its a beast, does not kick the Display Port through the discreet GPU so fails miserably with Nebula. However Ubuntu, Gnome and Breezy are great. So Linux is on this machine now. Although feels a bit strange having a laptop with 2 built in screens and choosing to use a Virtual one instead. So this is a dev machine but not choosing to use the XReal on it at the moment.
 ### **Kinda OK**
