@@ -36,3 +36,14 @@ Breezy solves my issues and I am finally here. Woohoooo!!!!!
 
 ## Next steps....
 Turn it into a Cyberdeck
+
+## How low can you go.. (Other devices, tried)
+Once I saw Breezy working so well I tried some of my other devices. I have a few, just to see if lower spec machines could cope.
+**Breezes it**
+Asus Zenbook Pro 14 Duo. As you would expect, this machine breezes it. This device although its a beast, does not kick the Display Port through the discreet GPU so fails miserably with Nebula. However Ubuntu, Gnome and Breezy are great. So Linux is on this machine now. Although feels a bit strange having a laptop with 2 built in screen and choosing to use a Virtual one. So this is a dev machine but not choosing to use the XReal on it at the moment.
+**Kinda OK**
+Lenovo Yogabook C390, the one with the eink keyboard. Actually works quite well, as long as you don't go widescreen
+**Fails**
+Headless MacBook 2016, tries to handle it but cant keep up, basically unusable
+GPD Pocket really can't handle it
+
