@@ -27,7 +27,7 @@ After the install activating Breezy was straight forward. The result is exactly 
 Running in Widescreen mode, curved display, and Movement look-ahead set to 20ms is great.
 
 ## No comparison to the Oculus Dev, Quest 2 or 3
-I have been wanting to code in a virtual environment for so long. And have been disappointed with all the click Baity posts and videos about working in VR.
+I have been wanting to code in a virtual environment for so long. And have been disappointed with all the click bait posts and videos about working in VR.
 
 Equally disappointed with those videos promising the same for the XReal.
 
