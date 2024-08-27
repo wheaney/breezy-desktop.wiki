@@ -47,5 +47,6 @@ Asus Zenbook Pro 14 Duo. As you would expect, this machine breezes it. This devi
 Lenovo Yogabook C390, the one with the eink keyboard. Actually works quite well, as long as you don't go widescreen
 ### **Fails**
 Headless MacBook 2016, tries to handle it but cant keep up, basically unusable
+
 GPD Pocket really can't handle it
 
