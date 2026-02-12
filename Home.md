@@ -1,5 +1,5 @@
 Welcome to the breezy-desktop wiki!
 
-[README - Overview, standard setup](https://github.com/wheaney/breezy-desktop#breezy-desktop)
+[Breezy KDE Distrobox setup](Breezy-KDE-Distrobox-setup)
 
 [Installing on Steam Deck](Installing-on-Steam-Deck)
